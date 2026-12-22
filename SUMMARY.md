@@ -2,7 +2,7 @@
 
 ## 🚀 WELCOME
 
-* [Bug Bounty Hub](README.md)
+* [Red Team Atlas — resource catalogue](README.md)
 * [BBH - Values](welcome/bbh-values.md)
 * [About the author](welcome/about-the-author.md)
 
