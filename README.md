@@ -2,19 +2,33 @@
 
 Curated open-source scripts, command-line utilities and supporting references for authorized red teaming, penetration testing, bug bounty research and adversary emulation.
 
-**66 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Legacy Bug Bounty Hub guides](SUMMARY.md) · [DFIR Atlas](https://github.com/Worldsleaks/DFIR-Atlas)
+**99 resources** · Updated 22 December 2026 · [Changelog](CHANGELOG.md) · [Legacy Bug Bounty Hub guides](SUMMARY.md) · [DFIR Atlas](https://github.com/Worldsleaks/DFIR-Atlas)
 
-Links point to original project repositories (or an explicitly identified official mirror). Licenses are summarized from repository metadata or license files; consult the upstream terms. Repository verification is not a safety, maintenance or execution guarantee. Use resources only within explicit authorization, documented scope and isolated labs where appropriate.
+Links point to original project repositories (or an explicitly identified official mirror). Licenses are summarized from repository metadata or license files; consult the upstream terms. Repository verification is not a safety, maintenance or execution guarantee. Use resources only within explicit authorization, documented scope and isolated labs where appropriate. Bug bounty scope filters are aids, not authorization: verify current rules, exclusions and rate limits with the program owner.
 
 ## Asset discovery & attack surface mapping
 
 - [Amass](<https://github.com/owasp-amass/amass>) *(Apache-2.0)* — Asset discovery and attack surface mapping.
+- [asnmap](<https://github.com/projectdiscovery/asnmap>) *(MIT)* — Maps supplied ASNs, organizations, domains and IPs to network metadata; confirm ownership and scope independently.
 - [dnsx](<https://github.com/projectdiscovery/dnsx>) *(MIT)* — DNS resolution and validation for target inventories.
+- [Findomain](<https://github.com/Findomain/Findomain>) *(GPL-3.0)* — Cross-platform domain inventory from passive sources; certain sources require accounts.
+- [gowitness](<https://github.com/sensepost/gowitness>) *(GPL-3.0)* — Captures website screenshots and metadata for authorized visual inventories.
+- [hakrawler](<https://github.com/hakluke/hakrawler>) *(GPL-3.0)* — Small web crawler for authorized site mapping.
+- [hakrevdns](<https://github.com/hakluke/hakrevdns>) *(MIT)* — Performs reverse DNS queries for supplied in-scope IP addresses.
 - [httprobe](<https://github.com/tomnomnom/httprobe>) *(MIT)* — Checks whether supplied domains expose HTTP(S) services.
 - [httpx](<https://github.com/projectdiscovery/httpx>) *(MIT)* — HTTP service probing and metadata collection.
 - [Katana](<https://github.com/projectdiscovery/katana>) *(MIT)* — Web crawler for discovering application endpoints in scope.
+- [puredns](<https://github.com/d3mondev/puredns>) *(GPL-3.0)* — Resolves supplied DNS names and filters wildcard or unreliable answers.
 - [Subfinder](<https://github.com/projectdiscovery/subfinder>) *(MIT)* — Passive subdomain enumeration for scoped domains.
 - [tlsx](<https://github.com/projectdiscovery/tlsx>) *(MIT)* — TLS metadata collection for scoped host inventories.
+
+## Bug bounty scope & historical URL triage
+
+- [gau](<https://github.com/lc/gau>) *(MIT)* — Collects known URLs from public archives and passive providers for scoped domains.
+- [Hacker-Scoper](<https://github.com/ItsIgnacioPortal/Hacker-Scoper>) *(AGPL-3.0)* — Filters supplied domains and IPs against user-defined scope rules; confirm the program's current authoritative scope independently.
+- [URLFinder](<https://github.com/projectdiscovery/urlfinder>) *(MIT)* — Passive URL discovery for scoped web assets.
+- [uro](<https://github.com/s0md3v/uro>) *(Apache-2.0)* — Reduces noisy URL lists by identifying redundant path and parameter patterns.
+- [waymore](<https://github.com/xnl-h4ck3r/waymore>) *(MIT)* — Collects historical URLs and archived responses for user-provided in-scope domains; some sources require accounts.
 
 ## Web applications & APIs
 
@@ -23,6 +37,29 @@ Links point to original project repositories (or an explicitly identified offici
 - [ffuf](<https://github.com/ffuf/ffuf>) *(MIT)* — HTTP input and content discovery fuzzer for test environments.
 - [Nuclei](<https://github.com/projectdiscovery/nuclei>) *(MIT)* — Template-driven security checks for scoped assets.
 - [ZAP](<https://github.com/zaproxy/zaproxy>) *(Apache-2.0)* — Intercepting proxy and web application security testing framework.
+
+## JavaScript & client-side review
+
+- [Anastasis](<https://github.com/0xazanul/Anastasis>) *(MIT)* — Early-stage JavaScript and source-map analysis for authorized endpoint inventories; inspect and validate before use.
+- [CSP Evaluator](<https://github.com/google/csp-evaluator>) *(Apache-2.0)* — Evaluates Content Security Policy definitions for common configuration weaknesses.
+- [jsluice](<https://github.com/BishopFox/jsluice>) *(MIT)* — Local extraction of URLs and paths from JavaScript; last repository push May 2024.
+- [subjs](<https://github.com/lc/subjs>) *(MIT)* — Extracts JavaScript resource URLs referenced by in-scope pages.
+- [xnLinkFinder](<https://github.com/xnl-h4ck3r/xnLinkFinder>) *(MIT)* — Discovers referenced URLs and endpoints in authorized web content and local files.
+
+## API & HTTP contract testing
+
+- [curlconverter](<https://github.com/curlconverter/curlconverter>) *(MIT)* — Converts cURL requests into code for reproducible authorized test cases.
+- [GraphQL Inspector](<https://github.com/graphql-hive/graphql-inspector>) *(MIT)* — Compares GraphQL schemas and validates documents against schema definitions.
+- [InQL](<https://github.com/doyensec/inql>) *(Apache-2.0)* — Open-source Burp Suite extension for reviewing GraphQL schemas in authorized assessments.
+- [jwt-cli](<https://github.com/mike-engel/jwt-cli>) *(MIT)* — Locally decodes and inspects JSON Web Tokens; use synthetic or explicitly authorized tokens.
+- [Kiterunner](<https://github.com/assetnote/kiterunner>) *(AGPL-3.0)* — Schema-aware API content discovery for explicitly authorized test environments.
+- [oasdiff](<https://github.com/oasdiff/oasdiff>) *(Apache-2.0)* — Compares OpenAPI descriptions and identifies API contract changes.
+- [proxify](<https://github.com/projectdiscovery/proxify>) *(MIT)* — Captures HTTP proxy traffic for analysis in scoped assessments.
+- [Schemathesis](<https://github.com/schemathesis/schemathesis>) *(MIT)* — Generates tests from OpenAPI and GraphQL schemas for controlled API validation.
+- [Spectral](<https://github.com/stoplightio/spectral>) *(Apache-2.0)* — Lints OpenAPI and AsyncAPI documents using configurable rules.
+- [WAFW00F](<https://github.com/EnableSecurity/wafw00f>) *(BSD-3-Clause)* — Identifies web application firewall technologies on authorized applications.
+- [WhatWeb](<https://github.com/urbanadventurer/WhatWeb>) *(GPL-2.0)* — Identifies web technologies from HTTP observations for scoped inventory.
+- [xh](<https://github.com/ducaale/xh>) *(MIT)* — Readable command-line HTTP client for reproducible requests and response inspection.
 
 ## Network, services & TLS
 
@@ -96,11 +133,16 @@ Links point to original project repositories (or an explicitly identified offici
 ## Reporting & workflow utilities
 
 - [anew](<https://github.com/tomnomnom/anew>) *(MIT)* — Appends unique lines to a file, keeping assessment inventories deduplicated.
+- [asciinema](<https://github.com/asciinema/asciinema>) *(GPL-3.0)* — Records terminal sessions as local text events for reproducible notes; remove secrets before sharing.
 - [csvkit](<https://github.com/wireservice/csvkit>) *(MIT)* — CSV inspection, conversion and analysis for assessment exports.
 - [DefectDojo](<https://github.com/DefectDojo/django-DefectDojo>) *(BSD-3-Clause)* — Open-source vulnerability management and finding deduplication.
 - [Dradis CE](<https://github.com/dradis/dradis-ce>) *(GPL-2.0)* — Collaborative security assessment reporting and evidence organization.
 - [fd](<https://github.com/sharkdp/fd>) *(Apache-2.0)* — Fast local file discovery for organizing assessment evidence.
+- [gron](<https://github.com/tomnomnom/gron>) *(MIT)* — Converts JSON to discrete, searchable assignments for local inspection of exports.
+- [jd](<https://github.com/josephburnett/jd>) *(MIT)* — Structural JSON and YAML diff for comparing captured API responses.
+- [jid](<https://github.com/simeji/jid>) *(MIT)* — Interactive local JSON exploration for inspecting response exports.
 - [jq](<https://github.com/jqlang/jq>) *(MIT)* — Command-line JSON filtering and transformation for assessment data.
 - [PwnDoc](<https://github.com/pwndoc/pwndoc>) *(MIT)* — Collaborative penetration test reporting.
 - [ripgrep](<https://github.com/BurntSushi/ripgrep>) *(Unlicense)* — Fast local text search across authorized source code and evidence.
 - [unfurl](<https://github.com/tomnomnom/unfurl>) *(MIT)* — Extracts URL components for organizing application testing inventories.
+- [yq](<https://github.com/mikefarah/yq>) *(MIT)* — Query and transform structured YAML and JSON assessment data locally.

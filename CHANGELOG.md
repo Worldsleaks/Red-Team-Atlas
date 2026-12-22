@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 — 2026-12-22
+
+- Added 33 open-source resources; 99 distinct resources in 14 categories.
+- Introduced dedicated categories for bug bounty scope and archived URL triage, JavaScript/client-side review, and API/HTTP contract testing.
+- Added specialized helpers for DNS inventory, visual inspection, structured response comparison and evidence workflows.
+- Verified canonical upstream repository metadata and license identifiers or source license files for new entries; resolved the GraphQL Inspector repository move.
+- Excluded archived, redundant or license-uncertain candidates. Marked an early-stage project and an older upstream push for transparency.
+- Confirmed unique resource URLs and preserved all 66 previous entries. No third-party code was installed or executed.
+
 ## 0.1.0 — 2026-12-22
 
 - Rebranded BugBountyHub as Red Team Atlas, preserving repository history and the original GitBook guides.
